@@ -1,4 +1,4 @@
-
+// test
 document.addEventListener('DOMContentLoaded', function() {
   const popup = document.getElementById('gift-product-popup');
   const closeBtn = popup ? popup.querySelector('.gift-popup-close') : null;
